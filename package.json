@@ -1,0 +1,44 @@
+{
+  "name": "easydocforms",
+  "version": "0.1.0",
+  "description": "Official Node.js SDK for the EasyDocForms Partner API — turn blank PDF intake forms into hosted fillable forms and get back completed, pixel-exact PDFs.",
+  "type": "module",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    }
+  },
+  "files": [
+    "index.js",
+    "index.d.ts"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "pdf",
+    "forms",
+    "healthcare",
+    "intake",
+    "api",
+    "sdk",
+    "easydocforms",
+    "webhooks"
+  ],
+  "author": "EasyDocForms <support@easydocforms.com>",
+  "license": "MIT",
+  "homepage": "https://easydocforms.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/easydocforms/easydocforms-node.git"
+  },
+  "bugs": {
+    "url": "https://github.com/easydocforms/easydocforms-node/issues"
+  }
+}
